@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# ⚡ CodeForge – Next-Generation Developer Collaboration Platform
+# ⚡ CodeForge 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-indigo.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/Node.js-18.x-emerald.svg)](https://nodejs.org/)
