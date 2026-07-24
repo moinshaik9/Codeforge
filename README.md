@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⚡ CodeForge – Next-Generation Developer Collaboration Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-indigo.svg)](https://opensource.org/licenses/MIT)
@@ -177,3 +178,6 @@ Access the unified production build via Nginx at `http://localhost`.
 
 ## 📄 License
 This project is licensed under the MIT License.
+=======
+# Codeforge
+>>>>>>> 35c89d6603701b64a7857784b2b23c243b0b6e6d
